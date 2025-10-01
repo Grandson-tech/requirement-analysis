@@ -1,0 +1,41 @@
+Booking Management System - Use Case Diagram
+
+Actors:
+- Guest (unregistered user)
+- Registered User (authenticated user)
+- Administrator
+- Payment Gateway (external system)
+- Email Service (external system)
+
+Use Cases:
+
+Guest Use Cases:
+- Browse Rooms
+- Search Rooms
+- View Room Details
+- Register Account
+- Login
+
+Registered User Use Cases:
+- Manage Profile
+- Create Booking
+- Modify Booking
+- Cancel Booking
+- View Booking History
+- Process Payment
+- Generate Invoice
+
+Administrator Use Cases:
+- Manage Rooms
+- View Reports
+- Manage Users
+- System Configuration
+
+External System Interactions:
+- Payment Gateway: Process Payment
+- Email Service: Send Notifications
+
+Relationships:
+- Guest extends to Registered User (after registration)
+- Registered User includes Payment Gateway for payment processing
+- All actors interact with Email Service for notifications
